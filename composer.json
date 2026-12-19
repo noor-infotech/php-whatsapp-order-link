@@ -1,0 +1,38 @@
+{
+    "name": "noor-infotech/php-whatsapp-order-link",
+    "description": "A small, framework-free PHP library for building WhatsApp order links (wa.me) — Indian mobile normalisation, cart-to-message formatting, paise-exact totals, zero dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["whatsapp", "wa.me", "india", "ordering", "cart", "chat-link"],
+    "homepage": "https://github.com/noor-infotech/php-whatsapp-order-link",
+    "authors": [
+        {
+            "name": "Noor Infotech & Software Solutions",
+            "email": "info@noorinfotech.co.in",
+            "homepage": "https://noorinfotech.co.in"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    },
+    "autoload": {
+        "psr-4": {
+            "NoorInfotech\\WhatsAppOrderLink\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NoorInfotech\\WhatsAppOrderLink\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
